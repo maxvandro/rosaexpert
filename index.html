@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RosaExpert AI</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<h1>🌺 RosaExpert AI</h1>
+<p>Assistente inteligente para cultivo de Rosas do Deserto</p>
+</header>
+
+<nav>
+<button onclick="show('dashboard')">Dashboard</button>
+<button onclick="show('plants')">Minhas Plantas</button>
+<button onclick="show('assistant')">Assistente IA</button>
+</nav>
+
+<main>
+
+<section id="dashboard">
+<h2>Visão geral</h2>
+<p>Controle suas plantas e receba orientações inteligentes.</p>
+</section>
+
+<section id="plants" class="hidden">
+<h2>Cadastro de Plantas</h2>
+<input id="plantName" placeholder="Nome da planta">
+<button onclick="addPlant()">Adicionar</button>
+<ul id="plantList"></ul>
+</section>
+
+<section id="assistant" class="hidden">
+<h2>Assistente IA</h2>
+<textarea id="question" placeholder="Descreva o problema da planta"></textarea>
+<button onclick="askAI()">Perguntar</button>
+<p id="response"></p>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
